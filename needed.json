@@ -1,0 +1,12 @@
+{
+    "reference_width_ft": 80.4, 
+    "road_side": "bottom",
+    "requirements": [
+        "Living",
+        "Kitchen",
+        "Master_Bed",
+        "Kids_Bed",
+        "Bath",
+        "Parking"
+    ]
+}
